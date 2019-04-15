@@ -31,3 +31,7 @@ All the content of the work (algorithm, sample dataset, and experiments) is avai
 project’s GitHub Page (https://github.com/nlp-pucrs/prescription-outliers) in order to be easily
 replicated. The sample dataset has no patient data; it only features a subset of the medication
 dataset, with information on dose, frequency, overdose, and underdose.
+
+### References:
+- [JBHI Cover Page Vol. 23, Issue 2](https://jbhi.embs.org/2019/02/27/medical-informatics-march-2019/)
+- [DDC-Outlier: Preventing Medication Errors Using Unsupervised Learning](https://ieeexplore.ieee.org/document/8340108)
