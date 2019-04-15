@@ -2,7 +2,7 @@
 
 ## Português
 
-Se você chegou a essa página, provavelmente tenteu acessar a API pelo navegador. Essa API só funciona utilizando o método POST, enviando um arquivo CSV.GZ e o USERID da instituição.
+Se você chegou a essa página, provavelmente tentou acessar a API pelo navegador. Essa API só funciona utilizando o método POST, enviando um arquivo CSV.GZ e o USERID da instituição.
 
 ## English
 
